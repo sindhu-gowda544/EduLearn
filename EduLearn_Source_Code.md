@@ -1,7 +1,5 @@
 # EduLearn – Complete Source Code
 
-This document contains the individual source files of the EduLearn project. On GitHub, click this Markdown file to read the code directly in your browser.
-
 ## Project files
 
 - `backend/core/config.py`
